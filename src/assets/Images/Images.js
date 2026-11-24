@@ -104,6 +104,9 @@ import alumni2016CelestineEsq from "./optimized/alumni2016-celestineesq.webp.web
 import alumni2016DrSoloAnyomi from "./optimized/alumni2016-drsoloanyomi.webp.webp";
 import alumni2017Abenabarfi from "./optimized/alumni2017-abenabarfi.webp.webp";
 import alumni2017Audrey from "./optimized/alumni2017-audrey.webp.webp";
+import ibCandidateLogo from "./optimized/IBCandidacyLogoRegular.png.webp";
+import ibCandidateLogoDark from "./optimized/IBCandidacyLogoDark.png.webp";
+
 
 export const Images = {
   agsLogo,
@@ -212,6 +215,8 @@ export const Images = {
   alumni2016DrSoloAnyomi,
   alumni2017Abenabarfi,
   alumni2017Audrey,
+  ibCandidateLogo,
+  ibCandidateLogoDark,
 };
 
 export const ImageCollections = {

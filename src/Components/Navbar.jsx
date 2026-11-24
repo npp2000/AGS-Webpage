@@ -18,6 +18,7 @@ const navLinks = [
       { label: "Facilities", href: "/campus-tour/" },
       { label: "Awards", href: "/about/#awards" },
       { label: "Discover", href: "/about/#discover" },
+      { label: "IB Candidacy", href: "/about/candidacy/" },
     ],
   },
   {

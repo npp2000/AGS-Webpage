@@ -32,6 +32,7 @@ const NewsletterPage = lazy(() => import('./Components/NewsletterPage'));
 const NewsPage = lazy(() => import('./Components/NewsPage'));
 import SchoolNews from './Components/SchoolNews';
 import Testimonials from './Components/Testimonials';
+const CandidacyPage = lazy(() => import('./Components/CandidacyPage'));
 
 const getCurrentRoute = () => {
   if (typeof window === 'undefined') {
@@ -46,7 +47,8 @@ const getCurrentRoute = () => {
 
   if (section === 'about' || window.location.hash === '#about') {
     if (academicDivision === 'founder') return { page: 'founder', academicDivision: null };
-    return { page: 'about', academicDivision: null };
+    if (academicDivision === 'candidacy') return { page: 'candidacy', academicDivision: null };
+     return { page: 'about', academicDivision: null };
   }
   if (section === 'academics' || window.location.hash === '#academics') {
     const normalizedDivision = academicDivision === 'pre-school' ? 'preschool' : academicDivision;
@@ -168,6 +170,7 @@ const App = () => {
       {currentPage === 'newsletter' && <NewsletterPage />}
       {currentPage === 'news' && <NewsPage />}
       {currentPage === 'home' && <HomePage />}
+      {currentPage === 'candidacy' && <CandidacyPage/>}
       </Suspense>
       <Footer />
     </div>

@@ -269,14 +269,15 @@ export default function AboutPage() {
               <MotionText as="article" className="border-l-4 border-[#6657c8] bg-white p-7 shadow-[0_20px_56px_rgba(67,56,37,0.08)] sm:p-9">
                 <SectionLabel>Our Mission</SectionLabel>
                 <MotionText as="p" className="mt-7 text-lg leading-9 text-[#4f4f62]">
-                  Our mission is to nurture inquiring, knowledgeable, and
-                  compassionate young people who embrace Africa's rich heritage
-                  while engaging with the world through intercultural
-                  understanding and respect. Rooted in a collaborative
-                  international philosophy, we strive to create a learning
-                  environment that inspires curiosity, critical thinking, and a
-                  deep sense of responsibility toward both local and global
-                  communities.
+                                  Our mission is to nurture inquisitive, knowledgeable and
+                                  compassionate young people who are proud of Africa's
+                                  heritage and who go on to engage with the world through an
+                                  appreciation of intercultural understanding and respect.
+                                  It is a mission grounded in an international and collaborative
+                                  philosophy, creating a learning environment that stimulates
+                                  the inquisitive mind, encourages critical thinking, and
+                                  instils a real sense of responsibility to the community,
+                                  both locally and globally.
                 </MotionText>
               </MotionText>
 
