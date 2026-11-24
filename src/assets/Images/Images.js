@@ -107,7 +107,6 @@ import alumni2017Audrey from "./optimized/alumni2017-audrey.webp.webp";
 import ibCandidateLogo from "./optimized/IBCandidacyLogoRegular.png.webp";
 import ibCandidateLogoDark from "./optimized/IBCandidacyLogoDark.png.webp";
 
-
 export const Images = {
   agsLogo,
   academicExcellence,

@@ -7,12 +7,24 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Components\\CandidacyPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets\\Images\\Images.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\Components\\Navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Components\\Navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\Components\\AboutPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Components\\AboutPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets\\Images\\Images.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\Components\\ParentTeacherAssociationPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -41,10 +53,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\Components\\CounsellingPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Components\\CounsellingPage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Github\\ags-edu\\src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,19 +62,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Images.js",
-              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js",
-              "RelativeDocumentMoniker": "src\\assets\\Images\\Images.js",
-              "ToolTip": "C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js",
-              "RelativeToolTip": "src\\assets\\Images\\Images.js",
-              "ViewState": "AgIAAKsAAAAAAAAAAAAIwNoAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-24T16:41:28.141Z",
+              "Title": "Navbar.jsx",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\Navbar.jsx",
+              "RelativeDocumentMoniker": "src\\Components\\Navbar.jsx",
+              "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\Navbar.jsx",
+              "RelativeToolTip": "src\\Components\\Navbar.jsx",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-11-24T19:15:46.925Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Github\\ags-edu\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-24T19:07:59.949Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -77,7 +100,7 @@
               "RelativeDocumentMoniker": "src\\Components\\CandidacyPage.jsx",
               "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\CandidacyPage.jsx",
               "RelativeToolTip": "src\\Components\\CandidacyPage.jsx",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAuwEwAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-24T04:52:44.269Z",
               "EditorCaption": "",
@@ -85,20 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AcademicsPage.jsx",
-              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\AcademicsPage.jsx",
-              "RelativeDocumentMoniker": "src\\Components\\AcademicsPage.jsx",
-              "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\AcademicsPage.jsx",
-              "RelativeToolTip": "src\\Components\\AcademicsPage.jsx",
-              "ViewState": "AgIAANwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-11-24T04:34:24.279Z",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "TransportPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\TransportPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\TransportPage.jsx",
@@ -107,11 +117,68 @@
               "ViewState": "AgIAAJ0AAAAAAAAAAAAAAK8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-24T00:39:05.175Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\App.jsx",
+              "RelativeDocumentMoniker": "src\\App.jsx",
+              "ToolTip": "C:\\Github\\ags-edu\\src\\App.jsx",
+              "RelativeToolTip": "src\\App.jsx",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-11-23T19:07:57.831Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AboutPage.jsx",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\AboutPage.jsx",
+              "RelativeDocumentMoniker": "src\\Components\\AboutPage.jsx",
+              "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\AboutPage.jsx",
+              "RelativeToolTip": "src\\Components\\AboutPage.jsx",
+              "ViewState": "AgIAAE4CAAAAAAAAAAAiwFgCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-11-23T18:58:15.349Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "AcademicsPage.jsx",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\AcademicsPage.jsx",
+              "RelativeDocumentMoniker": "src\\Components\\AcademicsPage.jsx",
+              "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\AcademicsPage.jsx",
+              "RelativeToolTip": "src\\Components\\AcademicsPage.jsx",
+              "ViewState": "AgIAANwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-11-24T04:34:24.279Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Images.js",
+              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js",
+              "RelativeDocumentMoniker": "src\\assets\\Images\\Images.js",
+              "ToolTip": "C:\\Github\\ags-edu\\src\\assets\\Images\\Images.js",
+              "RelativeToolTip": "src\\assets\\Images\\Images.js",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAIwNoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-24T16:41:28.141Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "CampusTourPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\CampusTourPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\CampusTourPage.jsx",
@@ -120,11 +187,12 @@
               "ViewState": "AgIAAJMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-24T00:13:28.552Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "CafeteriaPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\CafeteriaPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\CafeteriaPage.jsx",
@@ -133,11 +201,12 @@
               "ViewState": "AgIAADQAAAAAAAAAAAAgwBoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-24T00:12:16.23Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "CounsellingPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\CounsellingPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\CounsellingPage.jsx",
@@ -146,24 +215,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-23T23:45:15.687Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "App.jsx",
-              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\App.jsx",
-              "RelativeDocumentMoniker": "src\\App.jsx",
-              "ToolTip": "C:\\Github\\ags-edu\\src\\App.jsx",
-              "RelativeToolTip": "src\\App.jsx",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-11-23T19:07:57.831Z",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "FounderPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\FounderPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\FounderPage.jsx",
@@ -172,24 +229,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-23T19:03:50.71Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AboutPage.jsx",
-              "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\AboutPage.jsx",
-              "RelativeDocumentMoniker": "src\\Components\\AboutPage.jsx",
-              "ToolTip": "C:\\Github\\ags-edu\\src\\Components\\AboutPage.jsx",
-              "RelativeToolTip": "src\\Components\\AboutPage.jsx",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-11-23T18:58:15.349Z",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "ParentTeacherAssociationPage.jsx",
               "DocumentMoniker": "C:\\Github\\ags-edu\\src\\Components\\ParentTeacherAssociationPage.jsx",
               "RelativeDocumentMoniker": "src\\Components\\ParentTeacherAssociationPage.jsx",
@@ -198,6 +243,7 @@
               "ViewState": "AgIAAH0AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
               "WhenOpened": "2026-11-24T04:37:55.734Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]

@@ -9,10 +9,14 @@ Source code for the Accra Grammar School website.
 This project handles the school's public-facing website, including school information, admissions content, news and publications.
 
 The frontend is built with React, Vite and Tailwind CSS. The production website is hosted on Bluehost.
+This will be the single source of truth for the agsedu.org domain. 
+This repository maintains full autonomy of the website.
+Only authorized collaborators with write access can make reviews and changes to this repository
 
 ## Running locally
 
-You'll need Node.js and npm installed.
+You'll need Node.js and npm installed if you need to run and view changes locally on your PC. 
+
 
 ```bash
 git clone https://github.com/fidelnyame-80/ags-edu.git
