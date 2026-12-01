@@ -1,4 +1,3 @@
-import React, { useState } from "react";
 import { Images } from "../assets/Images/Images";
 import MotionText from "./MotionText";
 
@@ -20,50 +19,25 @@ function SectionLabel({ children, light = false }) {
 }
 
 function AccordionItem({ title, children }) {
-    const [isOpen, setIsOpen] = useState(false);
-
     return (
-        <div style={{
-            border: '1px solid #ccc', borderRadius: '8px', marginBottom: '10px', fontSize: 'small'
-        }}>
-            <button
-                style={{
-                    width: '100%',
-                    padding: '10px',
-                    backgroundColor: isOpen ? '#007bff' : '#f8f9fa',
-                    color: isOpen ? 'white' : '#333',
-                    textAlign: 'left',
-                    cursor: 'pointer',
-                    fontSize: '18px'  
-                }}
-                onClick={() => setIsOpen(!isOpen)}
-            >
+        <details className="rounded-xl border border-[#dcd6f3] bg-white open:bg-[#f4f1fb]">
+            <summary className="cursor-pointer px-4 py-3 text-base font-semibold text-[#171727] marker:text-[#6657c8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6657c8] sm:text-lg">
                 {title}
-            </button>
-            <div
-                style={{
-                    maxHeight: isOpen ? '200px' : '0',
-                    overflow: 'hidden',
-                    transition: 'max-height 0.3s ease',
-                    padding: '0 10px',
-                    fontSize: '18px'  
-                }}
-            >
+            </summary>
+            <p className="px-4 pb-4 text-base leading-7 text-[#555568] sm:text-lg">
                 {children}
-            </div>
-        </div>
+            </p>
+        </details>
     );
 }
 
-
 export default function CandidacyPage() {
-
     const items = [
         { title: "What does it mean to be an IB Candidate School?", content: "Candidate status is the official pre-authorization phase granted by the IB Organization. During this stage, our school teaches using the IB framework, trains faculty in official IB workshops, and works with an IB consultant ahead of our verification visit." },
         { title: "What is the difference between IB and Cambridge?", content: "Both are internationally recognized educational pathways, but they have different educational philosophies and approaches. The IB places strong emphasis on inquiry, conceptual understanding, international-mindedness and the development of the whole child. Cambridge programmes are structured around subject specific curricula and clearly defined learning objectives and qualifications." },
         { title: "What happens after my child completes the IB PYP?", content: "AGS intends to provide continuity through its existing GES Curriculum in Junior High School. Pupils will continue developing the knowledge and skills needed for their next academic stage, thus, the BECE preparation." },
         { title: "Does our child receive the benefits of an IB education now?", content: "Yes. Our classrooms already operate using the IB’s inquiry-based curriculum, assessment philosophies, and holistic teaching methods." },
-        { title: "When will the school become a fully authorized IB World School?", content: "The candidacy phase typically takes two to three years. We are currently preparing for our verification visit in <strong>[Target 2027]</strong>" },
+        { title: "When will the school become a fully authorized IB World School?", content: "The candidacy phase typically takes two to three years. We are currently preparing for our verification visit, with 2027 as our target." },
         { title: "How does the IB framework align with national standards?", content: "The IB is a flexible curriculum framework rather than a rigid textbook syllabus, allowing us to meet all required national standards while teaching through global contexts." },
         { title: "How are teachers trained for the IB?", content: "Our staff complete certified IB professional development workshops and collaborate weekly under the guidance of our IB Coordinator." },
         { title: "Will all children be enrolled in the IB Programme?", content: "The Primary Years Program will be for children from Pre-Kindergarten to Grade 6, JHS students will be prepared for the BECE Examinations." },
@@ -71,22 +45,22 @@ export default function CandidacyPage() {
     ];
     return (
         <main className="bg-[#fffefa] text-[#171727]">
-            <section className="relative overflow-hidden">
-                <div className="absolute inset-0">
-                    <img
-                        src={Images.ibCandidateLogo}
-                        alt="IB Candidacy Logo"
-                        className="h-full w-full object-cover"
-                        loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-r from-[#061a34]/90 via-[#061a34]/70 to-[#061a34]/50" />
-                </div>
-                <div className="relative px-5 pb-16 pt-24 sm:px-8 lg:px-20 lg:pt-32">
-                    <div className="mx-auto max-w-[1180px]">
+            <section className="bg-[#061a34] px-5 py-12 sm:px-8 lg:px-20 lg:py-20">
+                <div className="mx-auto grid max-w-[1180px] items-center gap-8 lg:grid-cols-[minmax(0,1fr)_12rem] lg:gap-16">
+                    <div className="w-28 rounded-2xl bg-white p-3 sm:w-32 lg:col-start-2 lg:row-start-1 lg:w-48 lg:p-4">
+                        <img
+                            src={Images.ibCandidateLogo}
+                            alt="IB Candidacy Logo"
+                            width="600"
+                            height="600"
+                            className="block h-auto w-full object-contain"
+                        />
+                    </div>
+                    <div className="lg:col-start-1 lg:row-start-1">
                         <MotionText
                             as="h1"
                             delay={0.08}
-                            className="mt-4 text-[2.35rem] font-bold leading-[1.04] text-white sm:text-[3.15rem] lg:text-[3.6rem]"
+                            className="text-[2.35rem] font-bold leading-[1.04] text-white sm:text-[3.15rem] lg:text-[3.6rem]"
                             style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
                         >
                             Official IB Candidate School*
@@ -94,7 +68,8 @@ export default function CandidacyPage() {
                         <MotionText
                             as="p"
                             delay={0.14}
-                            className="mt-5 max-w-[640px] text-lg leading-8 text-blue-100">
+                            className="mt-5 max-w-[640px] text-lg leading-8 text-blue-100"
+                        >
                             Accra Grammar School is proud to be pursuing authorization as an
                             International Baccalaureate (IB) World School. Discover an inquiry-based
                             education designed to unlock every child’s potential.
@@ -188,7 +163,7 @@ export default function CandidacyPage() {
 
                         <div className="rounded-[30px] border border-[#e8e5f0] bg-white p-6 shadow-[0_18px_50px_rgba(86,72,150,0.07)]">
                             <h3 className="text-lg font-extrabold text-[#171727]">
-                                Balanced 
+                                Balanced
                             </h3>
                             <p className="mt-3 text-sm leading-7 text-[#555568]">
                                 Maintain harmony between academic work, personal life, and well-being.
@@ -212,9 +187,14 @@ export default function CandidacyPage() {
                         </p>
                     </div>
 
-                    <p className="mt-10 text-center text-lg font-extrabold text-[#171727]">
-                        Seeing our daughter come home excited to share the questions she asked in class—not just the answers she memorized—shows us she is truly learning how to think. --- Parent Grade 3 Student</p>
-                   
+                    <figure className="mx-auto mt-10 max-w-[650px] text-center">
+                        <blockquote className="text-lg font-semibold leading-8 text-[#171727]">
+                            <p>“Seeing our daughter come home excited to share the questions she asked in class—not just the answers she memorized—shows us she is truly learning how to think.”</p>
+                        </blockquote>
+                        <figcaption className="mt-3 text-sm font-semibold text-[#555568]">
+                            Parent of a Grade 3 student
+                        </figcaption>
+                    </figure>
                 </div>
             </section>
 
@@ -229,7 +209,7 @@ export default function CandidacyPage() {
                             Or Need More IB Information?
                         </h2>
                         <p className="mx-auto mt-5 max-w-[640px] text-base leading-8 text-blue-100">
-                            Please contact the IB Cordinator.
+                            Please contact the IB Coordinator.
                         </p>
                         <a
                             href="/contacts/"
@@ -259,14 +239,12 @@ export default function CandidacyPage() {
                         </h5>
                     </MotionText>
 
-                        <div className="faq-wrap">
-                            <div className="faq-item">
-                                {items.map((item, index) => (
-                                    <AccordionItem key={index} title={item.title} children={item.content} />
-                                ))}
-                            </div>
-                        </div>
-                      </div>
+                    <div className="mx-auto mt-8 grid max-w-[820px] gap-3">
+                        {items.map(({ title, content }) => (
+                            <AccordionItem key={title} title={title}>{content}</AccordionItem>
+                        ))}
+                    </div>
+                </div>
             </section>
             <section className="px-5 py-16 sm:px-8 lg:px-20">
                 <div className="mx-auto max-w-[1180px]">
@@ -284,8 +262,7 @@ export default function CandidacyPage() {
                             }}
                         >
                             <p>
-                                *Accra Grammar School is a Candidate School for the [Primary Years /
-                                Middle Years / Diploma] Programme. This school is pursuing authorization
+                                *Accra Grammar School is a Candidate School for the Primary Years Programme. This school is pursuing authorization
                                 as an IB World School. These are schools that share a common
                                 philosophy—a commitment to high quality, challenging, international
                                 education that Accra Grammar School believes is important for our
@@ -301,7 +278,7 @@ export default function CandidacyPage() {
                     </MotionText>
                 </div>
             </section>
-            
+
         </main>
     );
 }
