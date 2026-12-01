@@ -37,7 +37,7 @@ The build output is in `dist/`.
 
 The live site runs on Bluehost. Changes should be tested locally and built before being deployed.
 
-The GitHub repository is the source for the website code, but not necessarily for every file already on the server. Server-managed content, including SpiderNews publications and existing archives, must be checked and preserved during deployment.
+This GitHub repository is the source for the website code, but not necessarily for every file already on the server. Server-managed content, including SpiderNews publications and existing archives, must be checked and preserved during deployment.
 
 Do not commit hosting credentials, environment files or other private configuration.
 
