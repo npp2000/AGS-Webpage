@@ -24,3 +24,4 @@ src/assets/Images/optimized/
 *.njsproj
 *.sln
 *.sw?
+.vs/
