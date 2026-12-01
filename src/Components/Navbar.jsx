@@ -249,7 +249,7 @@ export default function Navbar({ currentPage = "home" }) {
               : "pointer-events-none invisible -translate-y-3 opacity-0"
           }`}
         >
-          <div className="rounded-[1.75rem] border border-white/12 bg-[#081a35]/92 p-4 shadow-[0_24px_60px_rgba(1,8,20,0.55)] backdrop-blur-xl">
+          <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain rounded-[1.75rem] border border-white/12 bg-[#081a35]/92 p-4 shadow-[0_24px_60px_rgba(1,8,20,0.55)] backdrop-blur-xl">
             <div className="flex flex-col gap-2">
               {navLinks.map((link) => {
                 const isActive = link.page === currentPage;
